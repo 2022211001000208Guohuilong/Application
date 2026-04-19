@@ -1,0 +1,12 @@
+{
+  "color": [
+    {
+      "name": "default_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "theme_color",
+      "value": "#FF1BB2FF"
+    }
+  ]
+}

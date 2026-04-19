@@ -1,0 +1,25 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/tabsPage/HomePage",
+    "pages/tabsPage/NearbyPage",
+    "pages/tabsPage/MessagePage",
+    "pages/tabsPage/MinePage",
+    "pages/ChatPage",
+    "pages/SearchResultPage",
+    "pages/GoodsDetailPage",
+    "pages/tabsPage/AddIdle",
+    "pages/MessageAssistantPage",
+    "pages/Login",
+    "pages/Register",
+    "pages/Layout",
+    "pages/SettlementPage",
+    "pages/AddressListPage",
+    "pages/AddressEditPage",
+    "pages/Setting",
+    "pages/WaitingTradePage",
+    "pages/UserProfilePage",
+    "pages/ChangePasswordPage",
+    "pages/EditPage"
+  ]
+}

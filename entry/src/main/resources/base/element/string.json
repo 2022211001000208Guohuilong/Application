@@ -1,0 +1,104 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "邻享换物"
+    },
+    {
+      "name": "internet_permission_reason",
+      "value": "用于获取网络数据，实现物品交换和位置服务功能"
+    },
+    {
+      "name": "location_permission_reason",
+      "value": "用于获取用户位置信息，实现基于位置的物品交换和附近用户匹配"
+    },
+    {
+      "name": "read_image_video_permission_reason",
+      "value": "用于读取相册中的图片和视频，实现商品图片上传功能"
+    },
+    {
+      "name": "write_image_video_permission_reason",
+      "value": "用于保存图片和视频到相册，实现商品图片存储功能"
+    },
+    {
+      "name": "message_page_title",
+      "value": "消息"
+    },
+    {
+      "name": "message_assistant_title",
+      "value": "消息助手"
+    },
+    {
+      "name": "message_assistant_desc",
+      "value": "查看系统消息和交易提醒"
+    },
+    {
+      "name": "tab_all",
+      "value": "全部"
+    },
+    {
+      "name": "tab_unread",
+      "value": "未读"
+    },
+    {
+      "name": "tab_trade",
+      "value": "交易"
+    },
+    {
+      "name": "tab_system",
+      "value": "系统消息"
+    },
+    {
+      "name": "loading_text",
+      "value": "加载中..."
+    },
+    {
+      "name": "no_message_text",
+      "value": "暂无消息"
+    },
+    {
+      "name": "no_message_hint",
+      "value": "快去和卖家聊聊吧"
+    },
+    {
+      "name": "input_placeholder",
+      "value": "输入消息..."
+    },
+    {
+      "name": "send_button",
+      "value": "发送"
+    },
+    {
+      "name": "trade_operations",
+      "value": "交易操作"
+    },
+    {
+      "name": "initiate_trade",
+      "value": "发起交易"
+    },
+    {
+      "name": "confirm_trade",
+      "value": "确认交易"
+    },
+    {
+      "name": "cancel_trade",
+      "value": "取消交易"
+    },
+    {
+      "name": "complete_trade",
+      "value": "交易完成"
+    },
+    {
+      "name": "cancel_button",
+      "value": "取消"
+    }
+  ]
+}
